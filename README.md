@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**Edward555777/Edward555777** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+Senior Business Analyst with 5+ years of experience in banking, insurance and enterprise software projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working at AlfaInsurance, focusing on process automation and digital transformation initiatives.
+
+Interested in:
+- Analysis
+- AI
+- DeFi
+
+## Core Skills
+
+- Business Analysis
+- BPMN
+- UML
+- Requirements Engineering
+- Process Automation
+- SQL
+- Python
+- Jira
+- Confluence
+- Power BI
+
+## Free time from work
+
+🏒 Ice Hockey
+
+📚 Reading
+
+🌐 Following DeFi and digital finance innovations
